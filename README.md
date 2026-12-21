@@ -123,9 +123,11 @@ My projects demonstrate automated testing, containerized deployments, CI/CD, and
 <tr>
 <td>
 
-### LLM Chatbot Platform — Senior Capstone
+### [LLM Chatbot Platform — Senior Capstone](https://github.com/jdawood1/aws-ai-chatbot-case-study)
 
 Production-style LLM chatbot platform with a **TypeScript/Node.js backend**, **AWS deployment workflow**, and **WordPress integration**.
+
+[Read the public architecture case study →](https://github.com/jdawood1/aws-ai-chatbot-case-study) (team source remains private).
 
 **Tech:** TypeScript, Node.js, Express, Amazon Bedrock, Knowledge Bases/RAG, Guardrails, Docker, GitHub Actions, AWS ECS/Fargate, ECR, S3, CloudFront, React, Vite, Tailwind CSS, WordPress
 
