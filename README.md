@@ -2,11 +2,11 @@
 
 # John Dawood
 
-**Software Engineering Graduate | Backend Engineering | Cloud Deployment | CI/CD Automation**
+**Software Engineer | Backend & Cloud Development | CI/CD Automation**
 
-Software Engineering graduate from Arizona State University focused on backend systems, cloud deployment, automation, and practical AI integrations.
+Arizona State University software engineering graduate building REST APIs, full-stack applications, and cloud-native systems with Java/Spring Boot and TypeScript/Node.js.
 
-Recently completed a production-style LLM chatbot platform using **TypeScript/Node.js**, **Amazon Bedrock**, **Docker**, **GitHub Actions**, and **AWS**.
+My projects demonstrate automated testing, containerized deployments, CI/CD, and practical AI integration using AWS and Amazon Bedrock.
 
 <br/>
 
@@ -25,6 +25,12 @@ Recently completed a production-style LLM chatbot platform using **TypeScript/No
 
 <div align="center">
 
+<a href="https://openjdk.org/" target="_blank" rel="noopener noreferrer">
+  <img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+</a>
+<a href="https://spring.io/projects/spring-boot" target="_blank" rel="noopener noreferrer">
+  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" />
+</a>
 <a href="https://www.typescriptlang.org/" target="_blank" rel="noopener noreferrer">
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
 </a>
@@ -64,9 +70,6 @@ Recently completed a production-style LLM chatbot platform using **TypeScript/No
 
 <a href="https://www.python.org/" target="_blank" rel="noopener noreferrer">
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-</a>
-<a href="https://openjdk.org/" target="_blank" rel="noopener noreferrer">
-  <img src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
 </a>
 <a href="https://isocpp.org/" target="_blank" rel="noopener noreferrer">
   <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
@@ -186,7 +189,7 @@ YAML-driven simulator for build, test, package, artifacts, and telemetry workflo
 
 ## Current Focus
 
-- Backend engineering with TypeScript, Node.js, REST APIs, and cloud deployment.
+- Backend engineering with Java, Spring Boot, TypeScript, Node.js, and REST APIs.
 - CI/CD workflows with Docker, GitHub Actions, AWS ECR, and ECS/Fargate.
 - Practical AI integrations using Amazon Bedrock, RAG, and secure web embedding patterns.
 - Building reliable systems with clear validation, testing, and repeatable deployment workflows.
