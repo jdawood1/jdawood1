@@ -14,7 +14,7 @@ I build backend APIs, cloud-deployed applications, and business automation with 
 
 ### [AWS LLM Chatbot — Client-Sponsored Capstone](https://github.com/jdawood1/aws-ai-chatbot-case-study)
 
-Highest assessed contributor on a five-person engineering team delivering a deployed chatbot for sponsor testing and stakeholder demonstrations.
+Highest assessed contributor on a five-person engineering team delivering a deployed chatbot for Silicon Valley Therapy, for sponsor testing and stakeholder demonstrations.
 
 - Built a TypeScript/Node.js REST API integrating a WordPress widget with Amazon Bedrock Agents, Knowledge Bases (RAG), and Guardrails.
 - Automated checks, Docker builds, ECR image publishing, and ECS/Fargate staging deployments with GitHub Actions.
@@ -26,13 +26,13 @@ Public architecture case study; team source code remains private.
 
 Independently developed a full-stack Java/Spring Boot, React/TypeScript, and PostgreSQL application with separate workflows for students, club leaders, and administrators. Implemented membership and event business rules, automated JUnit/Mockito and Vitest tests, and reproducible local development using Flyway and Docker Compose.
 
+### [Engineering Academy — Independent Learning Platform](https://github.com/jdawood1/engineering-academy-case-study)
+
+Developing an interactive React/TypeScript algorithm-learning platform with Cloudflare Functions and D1 for progress persistence. Built a separate Fastify/TypeScript, Docker-backed Java grading prototype. Integration of the runner with the learning interface is planned; the platform is a work in progress. Public architecture case study; application source code remains private.
+
 ### [Interstate Auto Glass — Commercial Website](https://interstateautoglassga.com)
 
-Developed a business website using Astro and TypeScript, Cloudflare Pages, serverless quote and Google reviews endpoints, and automated quality checks. Source code remains private.
-
-### Engineering Academy — Independent Learning Platform
-
-Developing an interactive React/TypeScript algorithm-learning platform with Cloudflare Functions and D1 for progress persistence. Built a separate Fastify/TypeScript, Docker-backed Java grading prototype. Integration of the runner with the learning interface is planned; the platform is a work in progress.
+Built the company's website and developed an Astro/TypeScript rebuild with Cloudflare Pages, serverless quote and Google reviews endpoints, and automated quality checks. Prototyped internal software for inventory, scheduling, and payment tracking. Source code remains private.
 
 ## Additional projects
 
