@@ -1,197 +1,52 @@
-<div align="center">
-
 # John Dawood
 
-**Software Engineer | Backend & Cloud Development | CI/CD Automation**
+**Software Engineer | Backend, Cloud & AI Integration | Automation**
 
-Arizona State University software engineering graduate building REST APIs, full-stack applications, and cloud-native systems with Java/Spring Boot and TypeScript/Node.js.
+Arizona State University — B.S. in Software Engineering, **Summa Cum Laude (3.91 GPA)**, May 2026.
 
-My projects demonstrate automated testing, containerized deployments, CI/CD, and practical AI integration using AWS and Amazon Bedrock.
+I build backend APIs, cloud-deployed applications, and business automation with a focus on maintainability, automated testing, repeatable deployments, and practical problem-solving. I also co-own and help operate an auto glass business, where I apply software engineering to real operational needs.
 
-<br/>
+**Open to remote software engineering opportunities and occasional business travel.** Based in Metro Atlanta, GA.
 
-<a href="https://linkedin.com/in/johndawood" target="_blank" rel="noopener noreferrer">
-  <img src="https://img.shields.io/badge/LinkedIn-johndawood-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-<a href="mailto:j.dawood.dev@gmail.com" target="_blank" rel="noopener noreferrer">
-  <img src="https://img.shields.io/badge/Email-j.dawood.dev%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-</a>
+[LinkedIn](https://www.linkedin.com/in/johndawood) · [Email](mailto:j.dawood.dev@gmail.com)
 
-</div>
+## Selected engineering work
 
----
+### [AWS LLM Chatbot — Client-Sponsored Capstone](https://github.com/jdawood1/aws-ai-chatbot-case-study)
 
-## Core Stack
+Highest assessed contributor on a five-person engineering team delivering a deployed chatbot for sponsor testing and stakeholder demonstrations.
 
-<div align="center">
+- Built a TypeScript/Node.js REST API integrating a WordPress widget with Amazon Bedrock Agents, Knowledge Bases (RAG), and Guardrails.
+- Automated checks, Docker builds, ECR image publishing, and ECS/Fargate staging deployments with GitHub Actions.
+- Implemented request validation, CORS origin allowlisting, container-based smoke tests, and a React widget delivered via S3 and CloudFront.
 
-<a href="https://openjdk.org/" target="_blank" rel="noopener noreferrer">
-  <img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-</a>
-<a href="https://spring.io/projects/spring-boot" target="_blank" rel="noopener noreferrer">
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" />
-</a>
-<a href="https://www.typescriptlang.org/" target="_blank" rel="noopener noreferrer">
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-</a>
-<a href="https://nodejs.org/" target="_blank" rel="noopener noreferrer">
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-</a>
-<a href="https://expressjs.com/" target="_blank" rel="noopener noreferrer">
-  <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express" />
-</a>
-<a href="https://aws.amazon.com/bedrock/" target="_blank" rel="noopener noreferrer">
-  <img src="https://img.shields.io/badge/Amazon_Bedrock-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" alt="Amazon Bedrock" />
-</a>
-<a href="https://aws.amazon.com/" target="_blank" rel="noopener noreferrer">
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS" />
-</a>
-<a href="https://www.docker.com/" target="_blank" rel="noopener noreferrer">
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-</a>
-<a href="https://github.com/features/actions" target="_blank" rel="noopener noreferrer">
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
-</a>
-<a href="https://react.dev/" target="_blank" rel="noopener noreferrer">
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" />
-</a>
-<a href="https://www.postgresql.org/" target="_blank" rel="noopener noreferrer">
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-</a>
+Public architecture case study; team source code remains private.
 
-</div>
+### [SunDevil Connect — Student Organization Platform](https://github.com/jdawood1/sundevil-connect)
 
-<details>
-<summary><strong>Additional tools and technologies</strong></summary>
+Independently developed a full-stack Java/Spring Boot, React/TypeScript, and PostgreSQL application with separate workflows for students, club leaders, and administrators. Implemented membership and event business rules, automated JUnit/Mockito and Vitest tests, and reproducible local development using Flyway and Docker Compose.
 
-<br/>
+### [Interstate Auto Glass — Commercial Website](https://interstateautoglassga.com)
 
-<div align="center">
+Developed a business website using Astro and TypeScript, Cloudflare Pages, serverless quote and Google reviews endpoints, and automated quality checks. Source code remains private.
 
-<a href="https://www.python.org/" target="_blank" rel="noopener noreferrer">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-</a>
-<a href="https://isocpp.org/" target="_blank" rel="noopener noreferrer">
-  <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
-</a>
-<a href="https://dotnet.microsoft.com/en-us/languages/csharp" target="_blank" rel="noopener noreferrer">
-  <img src="https://img.shields.io/badge/C%23-68217A?style=flat-square&logo=csharp&logoColor=white" alt="C Sharp" />
-</a>
-<a href="https://vite.dev/" target="_blank" rel="noopener noreferrer">
-  <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
-</a>
-<a href="https://tailwindcss.com/" target="_blank" rel="noopener noreferrer">
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-</a>
-<a href="https://nextjs.org/" target="_blank" rel="noopener noreferrer">
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
-</a>
-<a href="https://flask.palletsprojects.com/" target="_blank" rel="noopener noreferrer">
-  <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask" />
-</a>
-<a href="https://www.mysql.com/" target="_blank" rel="noopener noreferrer">
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
-</a>
-<a href="https://www.mongodb.com/" target="_blank" rel="noopener noreferrer">
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
-</a>
-<a href="https://vitest.dev/" target="_blank" rel="noopener noreferrer">
-  <img src="https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white" alt="Vitest" />
-</a>
-<a href="https://jestjs.io/" target="_blank" rel="noopener noreferrer">
-  <img src="https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white" alt="Jest" />
-</a>
-<a href="https://docs.pytest.org/" target="_blank" rel="noopener noreferrer">
-  <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" alt="Pytest" />
-</a>
-<a href="https://www.postman.com/" target="_blank" rel="noopener noreferrer">
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" alt="Postman" />
-</a>
-<a href="https://www.cypress.io/" target="_blank" rel="noopener noreferrer">
-  <img src="https://img.shields.io/badge/Cypress-17202C?style=flat-square&logo=cypress&logoColor=white" alt="Cypress" />
-</a>
+### Engineering Academy — Independent Learning Platform
 
-</div>
+Developing an interactive React/TypeScript algorithm-learning platform with Cloudflare Functions and D1 for progress persistence. Built a separate Fastify/TypeScript, Docker-backed Java grading prototype. Integration of the runner with the learning interface is planned; the platform is a work in progress.
 
-</details>
+## Additional projects
 
----
+- [Build & Test Pipeline Simulator](https://github.com/jdawood1/build-test-pipeline-sim) — Python CLI for pipeline workflows, artifacts, and telemetry.
+- [Telemetry Dashboard](https://github.com/jdawood1/telemetry-dashboard) — Python data processing, analytics, and visualization.
 
-## Featured Project
+## Technical focus
 
-<table>
-<tr>
-<td>
-
-### [LLM Chatbot Platform — Senior Capstone](https://github.com/jdawood1/aws-ai-chatbot-case-study)
-
-Production-style LLM chatbot platform with a **TypeScript/Node.js backend**, **AWS deployment workflow**, and **WordPress integration**.
-
-[Read the public architecture case study →](https://github.com/jdawood1/aws-ai-chatbot-case-study) (team source remains private).
-
-**Tech:** TypeScript, Node.js, Express, Amazon Bedrock, Knowledge Bases/RAG, Guardrails, Docker, GitHub Actions, AWS ECS/Fargate, ECR, S3, CloudFront, React, Vite, Tailwind CSS, WordPress
-
-**Highlights**
-
-- Built a backend API for invoking an Amazon Bedrock Agent backed by Knowledge Base/RAG and Guardrails.
-- Designed secure public-web embedding patterns using CORS/origin allowlisting and request validation.
-- Automated CI/CD with GitHub Actions for linting, testing, Docker builds, ECR pushes, and ECS/Fargate staging deployments.
-- Containerized the API for production-like smoke testing before releases.
-- Built an embeddable React/Vite/Tailwind CSS chatbot UI delivered through a sandboxed WordPress plugin.
-
-</td>
-</tr>
-</table>
-
----
-
-## Supporting Projects
-
-Supporting projects focused on backend development, full-stack design, automation, testing, telemetry, and CLI workflows.
-
-<table>
-<tr>
-<td width="33%">
-
-### [SunDevil Connect](https://github.com/jdawood1/sundevil-connect)
-
-Full-stack student organization and event management platform with role-based workflows for students, organization leaders, and administrators.
-
-**Tech:** Java, Spring Boot, React, TypeScript, PostgreSQL, Docker, Flyway, JUnit, Vitest
-
-**Highlights:** Spring Boot API, React frontend, PostgreSQL persistence, Flyway migrations, Docker Compose setup, backend service tests, and frontend component/page tests.
-
-</td>
-<td width="33%">
-
-### [Telemetry Dashboard](https://github.com/jdawood1/telemetry-dashboard)
-
-Python CLI pipeline for ingesting, transforming, and visualizing gameplay telemetry.
-
-**Tech:** Python, Pandas, Matplotlib, Pytest, GitHub Actions
-
-**Highlights:** CLI data pipeline, usage charts, DAU/MAU metrics, latency stats, automated tests, and CI checks.
-
-</td>
-<td width="33%">
-
-### [Build & Test Pipeline Simulator](https://github.com/jdawood1/build-test-pipeline-sim)
-
-YAML-driven simulator for build, test, package, artifacts, and telemetry workflows.
-
-**Tech:** Python, YAML, Pytest, GitHub Actions
-
-**Highlights:** Simulated build/test/package workflow, JSON/CSV artifact exports, telemetry logs, and CI validation.
-
-</td>
-</tr>
-</table>
-
----
-
-## Current Focus
-
-- Backend engineering with Java, Spring Boot, TypeScript, Node.js, and REST APIs.
-- CI/CD workflows with Docker, GitHub Actions, AWS ECR, and ECS/Fargate.
-- Practical AI integrations using Amazon Bedrock, RAG, and secure web embedding patterns.
-- Building reliable systems with clear validation, testing, and repeatable deployment workflows.
+| Area | Technologies |
+| --- | --- |
+| Languages | Java, TypeScript, Python, JavaScript, SQL, C#, C++ |
+| Backend | Spring Boot, Node.js, Express, Fastify, REST APIs |
+| Cloud & DevOps | AWS (ECS/Fargate, ECR, S3, CloudFront), Cloudflare, Docker, GitHub Actions, CI/CD |
+| Data | PostgreSQL, MySQL, MongoDB, Flyway, Cloudflare D1 |
+| AI integration | Amazon Bedrock, RAG, Guardrails |
+| Testing & development | JUnit, Mockito, Vitest, Jest, Pytest, Postman, Git, Linux, Bash, Agile/Scrum |
+| Frontend | React, Vite, Astro, Tailwind CSS |
